@@ -1,4 +1,4 @@
-![Gopherciser logo](docs/images/logo.png)
+![Gopherciser logo](https://github.com/qlik-oss/gopherciser/blob/master/docs/images/logo.png)
 
 Gopherciser is used for load testing (that is, stress testing and performance measurement) in Qlik Sense® Enterprise deployments. It is based on [enigma-go](https://github.com/qlik-oss/enigma-go), which is a library for communication with the Qlik® Associative Engine. 
 
@@ -6,7 +6,7 @@ Gopherciser can run standalone, but is also included in the Qlik Sense Enterpris
 
 More information on Gopherciser is available here:
 
-* [Load testing - an introduction](./docs/README.md)
-* [Setting up load scenarios](./docs/settingup.md)
-* [Architecture and code structure](./architecture.md)
+* [Load testing - an introduction](introduction)
+* [Setting up load scenarios](config)
+
 
