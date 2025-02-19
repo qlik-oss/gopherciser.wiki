@@ -1,27 +1,6 @@
 # Setting up load scenarios
 
 A load scenario is defined in a JSON file with a number of sections.
-## Sections
-
-[connectionSettings](connectionSettings)
-
-[hooks](hooks)
-
-[loginSettings](loginSettings)
-
-scenario
-
-- [Common actions](commonActions)
-
-- [Qlik Sense Enterprise on Windows (QSEoW) actions](qseowActions)
-
-scheduler
-
-- [simple](simple)
-
-[sessionvariables](sessionvariables)
-
-[settings](settings)
 
 
 <details>
@@ -150,3 +129,25 @@ scheduler
 ```
 
 </details>
+## Sections
+
+[connectionSettings](connectionSettings)
+
+[hooks](hooks)
+
+[loginSettings](loginSettings)
+
+scenario
+
+- [Common actions](commonActions)
+
+- [Qlik Sense Enterprise on Windows (QSEoW) actions](qseowActions)
+
+scheduler
+
+- [simple](simple)
+
+[sessionvariables](sessionvariables)
+
+[settings](settings)
+
