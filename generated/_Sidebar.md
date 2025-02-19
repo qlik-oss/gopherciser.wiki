@@ -2,6 +2,8 @@
 
 - [Config](config)
 
+	- [sessionvariables](sessionvariables)
+
 	- [connectionSettings](connectionSettings)
 
 	- [hooks](hooks)
@@ -17,8 +19,6 @@
 	- Schedulers
 
 		- [simple](simple)
-
-	- [sessionvariables](sessionvariables)
 
 	- [settings](settings)
 

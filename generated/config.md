@@ -2,6 +2,8 @@
 
 A load scenario is defined in a JSON file with a number of sections.
 
+Some settings support the use of [sessionvariables](sessionvariables)
+
 
 <details>
 <summary>Example</summary>
@@ -129,6 +131,7 @@ A load scenario is defined in a JSON file with a number of sections.
 ```
 
 </details>
+
 ## Sections
 
 [connectionSettings](connectionSettings)
@@ -146,8 +149,6 @@ scenario
 scheduler
 
 - [simple](simple)
-
-[sessionvariables](sessionvariables)
 
 [settings](settings)
 
