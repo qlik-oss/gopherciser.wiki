@@ -7,7 +7,7 @@ Some action parameters support session variables. A session variable is defined 
 
 The following session variables are supported in actions:
 
-* `UserName`: The simulated username. This is not the same as the authenticated user, but rather how the username was defined by [Login settings](#login_settings).  
+* `UserName`: The simulated username. This is not the same as the authenticated user, but rather how the username was defined by [Login settings](loginSettings).  
 * `Session`: The enumeration of the currently simulated session.
 * `Thread`: The enumeration of the currently simulated "thread" or "concurrent user".
 * `ScriptVars`: A map containing script variables added by the action `setscriptvar`.
