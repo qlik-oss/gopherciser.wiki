@@ -1,1 +1,1 @@
-The file has been generated, do not edit manually
+This file has been automatically generated, do not edit manually
