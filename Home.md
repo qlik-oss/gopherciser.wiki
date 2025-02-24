@@ -8,5 +8,3 @@ More information on Gopherciser is available here:
 
 * [Load testing - an introduction](introduction)
 * [Load test scenario](Load-test-scenario)
-
-
