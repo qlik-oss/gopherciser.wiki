@@ -1,4 +1,4 @@
-[Home](home)
+[Home](Home)
 
 - [Load testing - an introduction](introduction)
 
