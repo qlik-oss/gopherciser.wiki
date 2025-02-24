@@ -279,7 +279,7 @@ Any command line overrides will be executed _after_ the overrides defined in fil
 
 ## Analyzing the test results
 
-A log file is recorded during each test execution. The `logs.filename` setting in the `settings` section of the load test script specifies the name of and the path to the log file (see [Setting up load scenarios](config)). If a file with the specified filename already exists, a number is appended to the filename (for example, if the file `xxxxx.yyy` already exists, the log file is stored as `xxxxx-001.yyy`). 
+A log file is recorded during each test execution. The `logs.filename` setting in the `settings` section of the load test script specifies the name of and the path to the log file (see [Load test scenario](Load-test-scenario)). If a file with the specified filename already exists, a number is appended to the filename (for example, if the file `xxxxx.yyy` already exists, the log file is stored as `xxxxx-001.yyy`). 
 
 The contents of the log file differ depending on the type of logging selected. Examples of rows that typically can be found in the log file include:
 
@@ -294,7 +294,7 @@ The test results (that is, log files) can be analyzed using the [Scalability Res
 Gopherciser is able to produce regression logs consumed by the regression
 analyzer in Qlik Senese Enterprise Scalability Tools (QSEST). Enable
 Regression logging with the `--regression` flag or in the script settings
-(see `settings.logs.regression` in [config](config)).
+(see `settings.logs.regression` in [Load test scenario](Load-test-scenario)).
 Regression logs are written to a separate file with a `.regression` filename
 extension, in the same directory and with the same base name as the test
 results.
@@ -344,7 +344,7 @@ These are the current limitations in Gopherciser:
 
 ## Links
 
-- [Setting up load scenarios](config)
+- [Load test scenario](Load-test-scenario)
 - [Supporting extensions and overriding defaults](sense-object-definitions)
 - [Example scenarios](examples)
 - [Using Gopherciser for pre-caching](pre-caching)

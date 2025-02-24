@@ -1,6 +1,6 @@
 [Home](home)
 
-- [Config](config)
+- [Load test scenario](Load-test-scenario)
 
 	- [sessionvariables](sessionvariables)
 

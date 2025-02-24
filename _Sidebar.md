@@ -1,5 +1,5 @@
 [Home](home)
 
-- [Config](config)
+- [Load test scenario](Load-test-scenario)
 
 - [Load testing - an introduction](introduction)

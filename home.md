@@ -7,6 +7,6 @@ Gopherciser can run standalone, but is also included in the Qlik Sense Enterpris
 More information on Gopherciser is available here:
 
 * [Load testing - an introduction](introduction)
-* [Setting up load scenarios](config)
+* [Load test scenario](Load-test-scenario)
 
 
