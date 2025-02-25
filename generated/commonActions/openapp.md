@@ -36,6 +36,7 @@ Open an app.
      }
 }
 ```
+
 ```json
 {
      "label": "OpenApp",
