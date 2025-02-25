@@ -1,6 +1,6 @@
 ## Hooks section
 
-This section contains the possibility to define hooks, which will send requests to a defined endpoint before and after a test execution.
+This section contains the possibility to define hooks, which will send requests to a defined endpoint before and/or after a test execution.
 
 * `preexecute`: Pre execution hook. Can be used to send a request to an endpoint before a test starts.
   * `url`: Url to send a request towards.
