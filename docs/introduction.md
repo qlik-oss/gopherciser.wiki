@@ -203,22 +203,22 @@ Sub-commands:
 
 Config file and overrides file can be piped from stdin. If no config is set stdin is assumed to be the config file, if config file is set, stdin is assumed to be the overrides file.
 
-This would execute the sheetchanger example from stdin:
+This would execute the configuration example from stdin:
 
 ```bash
-cat ./docs/examples/sheetChangerQlikCore.json | ./gopherciser x
+cat ./docs/examples/configuration_example.json | ./gopherciser x
 ```
 
 This would execute overrides from stdin:
 
 ```bash
-cat overrides.txt | ./gopherciser x -c ./docs/examples/sheetChangerQlikCore.json
+cat overrides.txt | ./gopherciser x -c ./docs/examples/configuration_example.json
 ```
 
-Advanced example. Use `jq` to disable all `sheetchanger` actions then run the sheet changer example script, this would now only do the openapp action:
+Advanced example. Use `jq` to disable all `thinktime` actions then run the configuration example script, this would now no longer simulate thinking between actions:
 
 ```bash
-jq '(.scenario[] | select(.action=="sheetchanger") | .settings.disabled) = true' ./docs/examples/sheetChangerQlikCore.json| ./gopherciser x
+jq '(.scenario[] | select(.action=="thinktime") | .settings.disabled) = true' ./docs/examples/configuration_example.json| ./gopherciser x
 ```
 
 #### Using script overrides
@@ -242,13 +242,13 @@ The syntax is path/to/key=value. A common thing to override would be the setting
 `scheduler` is in the root of the JSON, so the path to the key of `concurrentusers` would be `scheduler/settings/concurrentusers`. To override concurrent users from command line:
 
 ```bash
-./gopherciser x -c ./docs/examples/sheetChangerQlikCore.json -s 'scheduler/settings/concurrentusers=2'
+./gopherciser x -c ./docs/examples/configuration_example.json -s 'scheduler/settings/concurrentusers=2'
 ```
 
 Overriding a string, such as the server the servername requires it to be wrapped with double quotes. E.g. to override the server:
 
 ```bash
-./gopherciser x -c ./docs/examples/sheetChangerQlikCore.json -s 'connectionSettings/server="127.0.0.1"'
+./gopherciser x -c ./docs/examples/configuration_example.json -s 'connectionSettings/server="127.0.0.1"'
 ```
 
 Do note that the path is case sensitive. It needs to be `connectionSettings/server` as `connectionsettings/server` would try, and fail, to add new key called `connectionsettings`.
@@ -256,13 +256,13 @@ Do note that the path is case sensitive. It needs to be `connectionSettings/serv
 Overrides could also be used to with more advanced paths. If the position in `scenario` is known for `openapp` we could replace e.g. the app opened, assuming `openapp` is the first action in `scenario`:
 
 ```bash
-./gopherciser x -c ./docs/examples/sheetChangerQlikCore.json -s 'scenario/[0]/settings/app="mynewapp"'
+./gopherciser x -c ./docs/examples/configuration_example.json -s 'scenario/[2]/settings/app="mynewapp"'
 ```
 
 It could even replace an entire JSON object such as the `connectionSettings` with one replace call:
 
 ```bash
-./gopherciser x -c ./docs/examples/sheetChangerQlikCore.json -s 'connectionSettings={"mode":"ws","server":"127.0.0.1","port":19076}'
+./gopherciser x -c ./docs/examples/configuration_example.json -s 'connectionSettings={"mode":"ws","server":"127.0.0.1","port":19076}'
 ```
 
 Overrides could also be defined in a file. Each row in the file should be in the same format as when using overrides from command line, although should not be wrapped with single quotes as this is for command line interpretation purposes. Using the same overrides as above, the file could look like the following:
