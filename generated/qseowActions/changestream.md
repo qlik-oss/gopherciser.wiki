@@ -4,7 +4,7 @@ Change to specified stream. This makes the apps in the specified stream selectab
 * `mode`: Decides what kind of value the `stream` field contains. Defaults to `name`.
     * `name`: `stream` is the name of the stream.
     * `id`: `stream` is the ID if the stream.
-* `stream`: 
+* `stream`: Name or id of stream to change to depending on `mode`.
 
 ### Example
 
