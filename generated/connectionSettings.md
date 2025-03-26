@@ -4,6 +4,21 @@ This section of the JSON file contains connection information.
 
 JSON Web Token (JWT), an open standard for creation of access tokens, or WebSocket can be used for authentication. When using JWT, the private key must be available in the path defined by `jwtsettings.keypath`.
 
+### Creating private / public key pair
+
+Keypairs are most easily created using `openssl`. The private key is used by gopherciser and the public key used to when configuring the Sense environment. If no `Alg` is defined it will default to `RS512`.
+
+Supported signing algorithms in QSEoW Virtual proxy are: RS256, RS384, RS512. Elliptical curve algorithms are not supported in QSEoW virtual proxies.
+
+```bash
+# Generate a 4096 bit private key
+openssl genrsa -out privatekey.pem 4096
+# Generates a certificate valid for one year
+openssl req -new -x509 -key ./keyfiles/rsa.key -out ./keyfiles/rsa.cer -days 365 
+```
+
+The generated rsa.cer is what's used when creating the virtual proxy with `JWT` _Authentication Method_ in QSEoW.
+
 * `mode`: Authentication mode
     * `jwt`: JSON Web Token
     * `ws`: WebSocket
@@ -12,8 +27,9 @@ JSON Web Token (JWT), an open standard for creation of access tokens, or WebSock
   * `jwtheader`: JWT headers as an escaped JSON string. Custom headers to be added to the JWT header.
   * `claims`: JWT claims as an escaped JSON string.
   * `alg`: The signing method used for the JWT. Defaults to `RS512`, if omitted.
-      * For keyfiles in RSA format, supports `RS256`, `RS384` or `RS512`.
+      * For keyfiles in RSA format, supports `RS256`, `RS384`, `RS512`, `PS256`, `PS384` and `PS512`.
       * For keyfiles in EC format, supports `ES256`, `ES384` or `ES512`.
+      * For keyfiles in ed25519 format, supports `EdDSA`
 * `wssettings`: (WebSocket only) Settings for the WebSocket connection.
 * `server`: Qlik Sense host.
 * `virtualproxy`: Prefix for the virtual proxy that handles the virtual users.
