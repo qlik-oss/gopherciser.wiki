@@ -1,0 +1,49 @@
+{
+	"settings": {
+		"timeout": 300,
+		"logs": {
+			"metrics": true,
+			"debug": false,
+			"traffic": false,
+			"filename": "./logs/executionLogFileName.log"
+		}
+	},
+	"scheduler": {
+		"type": "simple",
+		"settings": {
+			"executiontime": 3600,
+			"iterations": 2,
+			"rampupdelay": 10.0,
+			"concurrentusers": 1,
+			"reuseusers": false
+		},
+		"iterationtimebuffer": {
+			"mode": "minduration",
+			"duration": "60s"
+		},
+		"reconnectsettings": {
+			"reconnect": true
+		}
+	},
+	"connectionSettings": {
+		"server": "DOMAIN.com",
+		"mode": "ws",
+		"security": true
+	},
+	"loginSettings": {
+		"type": "userlist",
+		"settings": {
+			"userList": [
+				{
+					"username": "My_User"
+				}
+			]
+		}
+	},
+	"scenario": [
+		{
+			"label": "OpenHub",
+			"action": "OpenHub"
+		}
+	]
+}

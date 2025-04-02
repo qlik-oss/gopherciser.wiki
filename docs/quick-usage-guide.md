@@ -1,0 +1,144 @@
+![](images/logo.png)
+
+# Quick Usage Guide
+
+* Gopherciser simulates user actions (such as opening a hub, logging in, etc.) by sending HTTP requests and managing WebSocket (ws) communication, effectively replicating real-world interactions with a web application.
+
+
+* As a user, you simply need to trigger the desired actions. For example, to open the hub, you just call the `OpenHub` action.
+
+# Creating Your First Script
+
+Let's create a simple Gopherciser [script](Simple_Gopherciser_Script.json) that performs a login and opens the hub.
+
+The script should include the following key sections:
+
+<details>
+  <summary>Settings Section</summary>
+
+  Configures how performance metrics, execution details, and errors are logged.
+
+  More details [here](settings).
+
+  ```json
+  "settings": {
+      "timeout": 300,
+      "logs": {
+          "metrics": false,
+          "debug": false,
+          "traffic": false,
+          "filename": "./logs/executionLogFileName.log"
+      }
+  }
+```
+</details>
+
+<details>
+  <summary>Scheduler Section</summary>
+
+Defines how the performance test is scheduled and executed.
+
+* The test runs for up to 1 hour (`executiontime`: 3600 seconds).
+* One user (`concurrentusers`: 1) will perform all actions 2 times (`iterations`: 2).
+* More details [here](simple).
+
+```json
+"scheduler": {
+		"type": "simple",
+		"settings": {
+			"executiontime": 3600,
+			"iterations": 2,
+			"rampupdelay": 10.0,
+			"concurrentusers": 1,
+			"reuseusers": false
+		},
+		"iterationtimebuffer": {
+			"mode": "minduration",
+			"duration": "60s"
+		},
+		"reconnectsettings": {
+			"reconnect": true
+		}
+	}
+```
+</details>
+
+<details>
+  <summary>Connection Settings section</summary>
+
+Defines the server configuration and handles user authentication.
+
+More details [here](connectionSettings).
+
+```json
+"connectionSettings": {
+		"server": "DOMAIN.com",
+		"mode": "ws",
+		"security": true
+	} 
+```
+</details>
+
+<details>
+  <summary>Login Settings section</summary>
+
+Defines the server and the configuration for a secure connection using WebSocket (ws)
+
+More details [here](loginSettings)
+
+```json
+"loginSettings": {
+		"type": "userlist",
+		"settings": {
+			"userList": [
+				{
+					"username": "My_User"
+				}
+			]
+		}
+	}
+```
+</details>
+
+<details>
+  <summary>Scenario section</summary>
+
+The Scenario section defines the sequence of actions to be performed.
+
+* List of supported [actions](scenario)
+
+```json
+"scenario": [
+		{
+			"label": "OpenHub",
+			"action": "OpenHub"
+		}
+	]
+```
+</details>
+
+# Script Execution 
+
+* Download Gophereciser from [here](https://github.com/qlik-oss/gopherciser/releases)
+* Run:
+`Gopherciser.exe -x -c PATH_TO_YOUR_SCRIPT`
+
+# Results Anlaysis
+
+* Download [Scalability Results Analyzer](https://community.qlik.com/t5/Scalability/Scalability-Results-Analyzer/td-p/1493648)
+* Upload this App to your tenant and launch it.
+* Go to "Data Load Editor" and upload the execution log file.
+* Click on "Load Data"
+* Go to "Sheet".
+	* "ReadMe": A brief overview of the app and the available filters.
+		* **RelativeTime**: Displays all results relative to the start of execution, instead of using their actual execution timestamps as in **ClockTime**.
+		* "Time Granuality": aggregate the results by min, 10min, hour or day.
+	* "Main": General overview of all execution log files. Examples include test duration, total response times, and more.
+	* "Response times, MS": 
+		* Provides details on the action level.
+		* Examples:
+			* Response times and error% aggregated per action.
+			* Response times, latency and error rates overtime.
+			* Detailed aggregate report for every action per file.
+	* "Errors": Provides the error count and detailed information about each error.
+	* "Gopherciser, Metric": Similar to the **"Response times, MS"** sheet, but provides more detailed information based on the endpoint rather than the action.
