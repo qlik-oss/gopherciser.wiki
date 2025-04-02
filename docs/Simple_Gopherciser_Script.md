@@ -1,3 +1,6 @@
+Simple gopherciser script
+
+```json
 {
 	"settings": {
 		"timeout": 300,
@@ -47,3 +50,4 @@
 		}
 	]
 }
+```
