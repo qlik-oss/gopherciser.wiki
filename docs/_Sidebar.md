@@ -1,5 +1,7 @@
 [Home](Home)
 
+- [Quick Usage Guide](quick-usage-guide)
+
 - [Load testing - an introduction](introduction)
 
     - [Availability testing](availability-testing)
@@ -15,5 +17,3 @@
         - [QSEoW with header authentication](example-qseow-header)
 
         - [QSEoW with JWT authentication](random-qseow)
-
-- [Quick Usage Guide](quick-usage-guide)
