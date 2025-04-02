@@ -1,5 +1,9 @@
 ![](images/logo.png)
 
+# Quick Usage Guide
+
+- [Quick Usage Guide](quick-usage-guide)
+
 # Load testing - an introduction
 
 To get reliable measurements when performing load testing, the following must be taken into consideration:
