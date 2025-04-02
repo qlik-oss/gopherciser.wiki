@@ -5,7 +5,7 @@
 			"metrics": true,
 			"debug": false,
 			"traffic": false,
-			"filename": "logs/executionLogFileName.log"
+			"filename": "./logs/executionLogFileName.log"
 		}
 	},
 	"scheduler": {
@@ -15,7 +15,7 @@
 			"iterations": 2,
 			"rampupdelay": 10.0,
 			"concurrentusers": 1,
-			"reuseusers": true
+			"reuseusers": false
 		},
 		"iterationtimebuffer": {
 			"mode": "minduration",
@@ -26,7 +26,7 @@
 		}
 	},
 	"connectionSettings": {
-		"server": "TENANT_DOMAIN.com",
+		"server": "DOMAIN.com",
 		"mode": "ws",
 		"security": true
 	},

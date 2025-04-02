@@ -5,7 +5,7 @@
 * Gopherciser simulates user actions (such as opening a hub, logging in, etc.) by sending HTTP requests and managing WebSocket (ws) communication, effectively replicating real-world interactions with a web application.
 
 
-* As a user, you simply need to trigger the desired actions. For example, to open the hub, you just call the `ElasticOpenHub` action.
+* As a user, you simply need to trigger the desired actions. For example, to open the hub, you just call the `OpenHub` action.
 
 # Creating Your First Script
 
@@ -27,7 +27,7 @@ The script should include the following key sections:
           "metrics": false,
           "debug": false,
           "traffic": false,
-          "filename": "logs/executionLogFileName.log"
+          "filename": "./logs/executionLogFileName.log"
       }
   }
 ```
@@ -50,7 +50,7 @@ Defines how the performance test is scheduled and executed.
 			"iterations": 2,
 			"rampupdelay": 10.0,
 			"concurrentusers": 1,
-			"reuseusers": true
+			"reuseusers": false
 		},
 		"iterationtimebuffer": {
 			"mode": "minduration",
@@ -72,7 +72,7 @@ More details [here](connectionSettings).
 
 ```json
 "connectionSettings": {
-		"server": "TENANT_DOMAIN.com",
+		"server": "DOMAIN.com",
 		"mode": "ws",
 		"security": true
 	} 
