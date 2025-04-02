@@ -105,7 +105,7 @@ More details [here](loginSettings)
 
 The Scenario section defines the sequence of actions to be performed.
 
-* List of supported [actions](examples)
+* List of supported [actions](groups)
 
 ```json
 "scenario": [
