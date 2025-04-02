@@ -344,10 +344,10 @@ These are the current limitations in Gopherciser:
 
 ## Links
 
+- [Quick Usage Guide](quick-usage-guide)
 - [Load test scenario](Load-test-scenario)
 - [Supporting extensions and overriding defaults](sense-object-definitions)
 - [Example scenarios](examples)
 - [Using Gopherciser for pre-caching](pre-caching)
 - [Using Gopherciser for availability testing](availability-testing)
 - [Extending Gopherciser](extending-gopherciser)
-- [Quick Usage Guide](quick-usage-guide)
