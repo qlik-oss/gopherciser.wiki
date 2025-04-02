@@ -9,7 +9,7 @@
 
 # Creating Your First Script
 
-Let's create a simple Gopherciser [script](./Simple_Gopherciser_Script.json) that performs a login and opens the hub.
+Let's create a simple Gopherciser [script](Simple_Gopherciser_Script) that performs a login and opens the hub.
 
 The script should include the following key sections:
 
