@@ -350,3 +350,4 @@ These are the current limitations in Gopherciser:
 - [Using Gopherciser for pre-caching](pre-caching)
 - [Using Gopherciser for availability testing](availability-testing)
 - [Extending Gopherciser](extending-gopherciser)
+- [Quick Usage Guide](quick-usage-guide)
