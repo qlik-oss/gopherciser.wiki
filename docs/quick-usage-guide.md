@@ -16,7 +16,7 @@ The script should include the following key sections:
 <details>
   <summary>Settings Section</summary>
 
-  Configures how performance metrics, execution details, and errors are logged.
+  Defines how performance metrics, execution details, and errors are recorded in the execution log file, which, in this example, is located at "./logs/executionLogFileName.log".
 
   More details [here](settings).
 
