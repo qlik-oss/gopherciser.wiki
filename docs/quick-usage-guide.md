@@ -21,15 +21,15 @@ The script should include the following key sections:
   More details [here](settings).
 
   ```json
-  "settings": {
-      "timeout": 300,
-      "logs": {
-          "metrics": false,
-          "debug": false,
-          "traffic": false,
-          "filename": "./logs/executionLogFileName.log"
-      }
+ "settings": {
+  "timeout": 300,
+  "logs": {
+    "metrics": false,
+    "debug": false,
+    "traffic": false,
+    "filename": "./logs/executionLogFileName.log"
   }
+}
 ```
 </details>
 
@@ -49,22 +49,22 @@ In this eaxmple:
 
 ```json
 "scheduler": {
-		"type": "simple",
-		"settings": {
-			"executiontime": 3600,
-			"iterations": -1,
-			"rampupdelay": 1.0,
-			"concurrentusers": 100,
-			"reuseusers": false
-		},
-		"iterationtimebuffer": {
-			"mode": "minduration",
-			"duration": "60s"
-		},
-		"reconnectsettings": {
-			"reconnect": true
-		}
-	}
+  "type": "simple",
+  "settings": {
+    "executiontime": 3600,
+    "iterations": -1,
+    "rampupdelay": 1.0,
+    "concurrentusers": 100,
+    "reuseusers": false
+  },
+  "iterationtimebuffer": {
+    "mode": "minduration",
+    "duration": "60s"
+  },
+  "reconnectsettings": {
+    "reconnect": true
+  }
+}
 ```
 </details>
 
@@ -77,10 +77,10 @@ More details [here](connectionSettings).
 
 ```json
 "connectionSettings": {
-		"server": "DOMAIN.com",
-		"mode": "ws",
-		"security": true
-	} 
+  "server": "DOMAIN.com",
+  "mode": "ws",
+  "security": true
+}
 ```
 </details>
 
@@ -93,12 +93,12 @@ More details [here](loginSettings)
 
 ```json
 "loginSettings": {
-		"type": "prefix",
-		"settings": {
-			"directory": "ANY_DIR",
-                        "prefix": "USER"
-		}
-	}
+  "type": "prefix",
+  "settings": {
+    "directory": "anydir",
+    "prefix": "Nunit"
+  }
+}
 ```
 </details>
 
