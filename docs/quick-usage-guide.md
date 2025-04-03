@@ -107,7 +107,11 @@ More details [here](loginSettings)
 
 The Scenario section defines the sequence of actions to be performed.
 
-* List of supported [actions](groups)
+List of supported [actions](groups)
+
+In the below example:
+* All users will execute the actions in order, starting with `OpenHub` and ending with `thinktime` before repeating the sequence from the beginning.
+* DRemember to simulate user think time using `thinktime`.
 
 ```json
 "scenario": [
