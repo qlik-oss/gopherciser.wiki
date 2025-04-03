@@ -40,7 +40,7 @@ Defines how the performance test is scheduled and executed.
 
 The execution continues for the duration in seconds specified by `executiontime` or until the defined `iterations` are completed, whichever occurs first.
 
-* More details [here](simple).
+More details [here](simple).
 
 In this eaxmple:
 * The test runs for 1 hour (`executiontime`: 3600 seconds).
