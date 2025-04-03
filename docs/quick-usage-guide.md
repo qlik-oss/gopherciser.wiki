@@ -21,7 +21,7 @@ The script should include the following key sections:
   More details [here](settings).
 
   ```json
- "settings": {
+"settings": {
   "timeout": 300,
   "logs": {
     "metrics": false,
