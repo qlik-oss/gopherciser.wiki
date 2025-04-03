@@ -20,7 +20,7 @@ The script should include the following key sections:
 
   More details [here](settings).
 
-  ```json
+```json
 "settings": {
   "timeout": 300,
   "logs": {
