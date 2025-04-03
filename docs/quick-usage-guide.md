@@ -95,8 +95,8 @@ More details [here](loginSettings)
 "loginSettings": {
   "type": "prefix",
   "settings": {
-    "directory": "anydir",
-    "prefix": "Nunit"
+    "directory": "ANY_DIR",
+    "prefix": "USER"
   }
 }
 ```
