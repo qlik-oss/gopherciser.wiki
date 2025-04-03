@@ -146,6 +146,15 @@ The Scenario section defines the sequence of actions to be performed.
     "settings": {
       "title": "Generated sheet"
     }
+  },
+  {
+    "label": "TimerDelay",
+    "action": "thinktime",
+    "settings": {
+      "type": "uniform",
+      "mean": 12.5,
+      "dev": 2.5
+    }
   }
 ]
 ```
