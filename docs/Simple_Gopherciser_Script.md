@@ -36,8 +36,8 @@ Simple gopherciser script
   "loginSettings": {
     "type": "prefix",
     "settings": {
-      "directory": "anydir",
-      "prefix": "Nunit"
+      "directory": "ANY_DIR",
+      "prefix": "USER"
     }
   },
   "scenario": [
