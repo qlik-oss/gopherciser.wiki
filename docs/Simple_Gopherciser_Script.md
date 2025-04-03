@@ -44,6 +44,38 @@ Simple gopherciser script
     {
       "label": "OpenHub",
       "action": "OpenHub"
+    },
+    {
+      "label": "TimerDelay",
+      "action": "thinktime",
+      "settings": {
+        "type": "uniform",
+        "mean": 12.5,
+        "dev": 2.5
+      }
+    },
+    {
+      "label": "OpenApp",
+      "action": "OpenApp",
+      "settings": {
+        "appmode": "guid",
+        "app": "7967af99-68b6-464a-86de-81de8937dd56"
+      }
+    },
+    {
+      "label": "TimerDelay",
+      "action": "thinktime",
+      "settings": {
+        "type": "uniform",
+        "mean": 12.5,
+        "dev": 2.5
+      }
+    },
+    {
+      "action": "createsheet",
+      "settings": {
+        "title": "Generated sheet"
+      }
     }
   ]
 }
