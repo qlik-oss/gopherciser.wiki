@@ -76,6 +76,15 @@ Simple gopherciser script
       "settings": {
         "title": "Generated sheet"
       }
+    },
+    {
+      "label": "TimerDelay",
+      "action": "thinktime",
+      "settings": {
+        "type": "uniform",
+        "mean": 12.5,
+        "dev": 2.5
+      }
     }
   ]
 }
