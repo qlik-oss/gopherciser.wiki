@@ -15,9 +15,9 @@ Simple gopherciser script
     "type": "simple",
     "settings": {
       "executiontime": 3600,
-      "iterations": 2,
-      "rampupdelay": 10.0,
-      "concurrentusers": 1,
+      "iterations": -1,
+      "rampupdelay": 1.0,
+      "concurrentusers": 100,
       "reuseusers": false
     },
     "iterationtimebuffer": {
