@@ -93,13 +93,10 @@ More details [here](loginSettings)
 
 ```json
 "loginSettings": {
-		"type": "userlist",
+		"type": "prefix",
 		"settings": {
-			"userList": [
-				{
-					"username": "My_User"
-				}
-			]
+			"directory": "ANY_DIR",
+                        "prefix": "USER"
 		}
 	}
 ```
