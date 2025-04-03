@@ -38,18 +38,23 @@ The script should include the following key sections:
 
 Defines how the performance test is scheduled and executed.
 
-* The test runs for up to 1 hour (`executiontime`: 3600 seconds).
-* One user (`concurrentusers`: 1) will perform all actions 2 times (`iterations`: 2).
+The execution continues for the duration in seconds specified by `executiontime` or until the defined `iterations` are completed, whichever occurs first.
+
 * More details [here](simple).
+
+In this eaxmple:
+* The test runs for 1 hour (`executiontime`: 3600 seconds).
+* 100 users (`concurrentusers`: 100) will continuously perform all actions (`iterations`: -1) until execution ends.
+* The script launches 1 user every second (`rampupdelay`: 1.0), reaching 100 concurrent users after 100 seconds.
 
 ```json
 "scheduler": {
 		"type": "simple",
 		"settings": {
 			"executiontime": 3600,
-			"iterations": 2,
-			"rampupdelay": 10.0,
-			"concurrentusers": 1,
+			"iterations": -1,
+			"rampupdelay": 1.0,
+			"concurrentusers": 100,
 			"reuseusers": false
 		},
 		"iterationtimebuffer": {
