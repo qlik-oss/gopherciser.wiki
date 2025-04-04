@@ -51,8 +51,8 @@ Simple gopherciser script
       "label": "OpenApp",
       "action": "OpenApp",
       "settings": {
-        "appmode": "guid",
-        "app": "7967af99-68b6-464a-86de-81de8937dd56"
+        "appmode": "name",
+        "app": "PT4MSSD"
       }
     },
     {
@@ -65,9 +65,10 @@ Simple gopherciser script
       }
     },
     {
-      "action": "createsheet",
+      "label": "ChangeSheet",
+      "action": "ChangeSheet",
       "settings": {
-        "title": "Generated sheet"
+        "id": "qmGcYS"
       }
     },
     {
