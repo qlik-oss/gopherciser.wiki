@@ -47,7 +47,6 @@ In this eaxmple:
 * 100 users (`concurrentusers`: 100) will continuously perform all actions (`iterations`: -1) until execution ends.
 * The script launches 1 user every second (`rampupdelay`: 1.0), reaching 100 concurrent users after 100 seconds.
 * If an iteration completes in less than 60 seconds `duration`, the script will wait until the full 60 seconds have passed before starting the next one.
-* Re-connection attempts `reconnect` are enabled in case of unexpected disconnects.
 
 ```json
 "scheduler": {
@@ -62,9 +61,6 @@ In this eaxmple:
   "iterationtimebuffer": {
     "mode": "minduration",
     "duration": "60s"
-  },
-  "reconnectsettings": {
-    "reconnect": true
   }
 }
 ```
