@@ -23,9 +23,6 @@ Simple gopherciser script
     "iterationtimebuffer": {
       "mode": "minduration",
       "duration": "60s"
-    },
-    "reconnectsettings": {
-      "reconnect": true
     }
   },
   "connectionSettings": {
