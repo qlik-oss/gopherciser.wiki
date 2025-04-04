@@ -19,6 +19,13 @@ Simple gopherciser script
       "rampupdelay": 1.0,
       "concurrentusers": 100,
       "reuseusers": false
+    },
+    "iterationtimebuffer": {
+      "mode": "minduration",
+      "duration": "60s"
+    },
+    "reconnectsettings": {
+      "reconnect": true
     }
   },
   "connectionSettings": {
