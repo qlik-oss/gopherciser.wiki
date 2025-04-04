@@ -87,6 +87,6 @@ Simple gopherciser script
         "dev": 2.5
       }
     }
-  ]
+  ]  
 }
 ```
