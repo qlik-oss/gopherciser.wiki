@@ -164,8 +164,16 @@ In the below example:
 * Execute the following command in the command prompt:
 `Gopherciser.exe x -c .\PATH_TO_YOUR_SCRIPT`
 * As the script executes, relevant information will be displayed in the command prompt.
-* In the example below, there are no errors or warnings so far, and one user is currently running:
-`2025-04-03T19:07:29+02:00 Err<0> Warn<0> ActvSess<1> TotSess<1> Actns<4> Reqs<10>`
+* In the example below, there are currently no errors or warnings. One user has performed 9 actions, resulting in 70 HTTP requests.
+
+`2025-04-03T19:07:29+02:00 Err<0> Warn<0> ActvSess<1> TotSess<1> Actns<4> Reqs<10>
+2025-04-03T19:07:09+02:00 Err<0> Warn<0> ActvSess<0> TotSess<0> Actns<0> Reqs<0>
+2025-04-03T19:07:19+02:00 Err<0> Warn<0> ActvSess<1> TotSess<1> Actns<2> Reqs<1>
+2025-04-03T19:07:29+02:00 Err<0> Warn<0> ActvSess<1> TotSess<1> Actns<4> Reqs<10>
+2025-04-03T19:07:39+02:00 Err<0> Warn<0> ActvSess<1> TotSess<1> Actns<6> Reqs<18>
+2025-04-03T19:07:49+02:00 Err<0> Warn<0> ActvSess<1> TotSess<1> Actns<7> Reqs<70>
+2025-04-03T19:07:59+02:00 Err<0> Warn<0> ActvSess<1> TotSess<1> Actns<8> Reqs<70>
+TotErrors<0> TotWarnings<0> TotActions<9> TotRequests<79> Duration<51.5440913s>`
 
 # Results Analysis
 
