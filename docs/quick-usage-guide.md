@@ -56,13 +56,6 @@ In this eaxmple:
     "rampupdelay": 1.0,
     "concurrentusers": 100,
     "reuseusers": false
-  },
-  "iterationtimebuffer": {
-    "mode": "minduration",
-    "duration": "60s"
-  },
-  "reconnectsettings": {
-    "reconnect": true
   }
 }
 ```
@@ -168,7 +161,6 @@ In the below example:
 
 * Download Gophereciser from [here](https://github.com/qlik-oss/gopherciser/releases)
 * Execute the following command in the command prompt:
-
 `Gopherciser.exe x -c .\PATH_TO_YOUR_SCRIPT`
 * As the script executes, relevant information will be displayed in the command prompt.
 * In the example below, there are no errors or warnings so far, and one user is currently running:
