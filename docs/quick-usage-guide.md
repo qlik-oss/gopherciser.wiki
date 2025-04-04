@@ -103,7 +103,8 @@ The Scenario section defines the sequence of actions to be performed.
 List of supported [actions](groups)
 
 In the below example:
-* All users will execute the actions in order, starting with `OpenHub` and ending with `thinktime` before repeating the sequence from the beginning.
+* All users will sequentially open the hub `OpenHub`, launch "PT4MSSD" app `OpenApp` then switch to "qmGcYS" sheet `ChangeSheet` within that app.
+* will restart from the beginning and continue until either the specified number of iterations `iterations` or the execution time limit `executiontime` is reached.
 * Remember to simulate user think time using `thinktime`.
 
 ```json
