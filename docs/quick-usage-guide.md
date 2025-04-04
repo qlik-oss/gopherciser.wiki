@@ -168,7 +168,8 @@ In the below example:
 
 * Download Gophereciser from [here](https://github.com/qlik-oss/gopherciser/releases)
 * Execute the following command in the command prompt:
-`Gopherciser.exe -x -c .\PATH_TO_YOUR_SCRIPT`
+
+`Gopherciser.exe x -c .\PATH_TO_YOUR_SCRIPT`
 * As the script executes, relevant information will be displayed in the command prompt.
 * In the example below, there are no errors or warnings so far, and one user is currently running:
 `2025-04-03T19:07:29+02:00 Err<0> Warn<0> ActvSess<1> TotSess<1> Actns<4> Reqs<10>`
