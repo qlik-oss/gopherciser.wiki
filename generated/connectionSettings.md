@@ -26,7 +26,7 @@ The generated rsa.cer is what's used when creating the virtual proxy with `JWT` 
   * `keypath`: Local path to the JWT key file.
   * `jwtheader`: JWT headers as an escaped JSON string. Custom headers to be added to the JWT header.
   * `claims`: JWT claims as an escaped JSON string.
-  * `alg`: The signing method used for the JWT. Defaults to `RS512`, if omitted.
+  * `alg`: The signing method used for the JWT. Defaults to `RS512` for RSA private keys if omitted.
       * For keyfiles in RSA format, supports `RS256`, `RS384`, `RS512`, `PS256`, `PS384` and `PS512`.
       * For keyfiles in EC format, supports `ES256`, `ES384` or `ES512`.
       * For keyfiles in ed25519 format, supports `EdDSA`
