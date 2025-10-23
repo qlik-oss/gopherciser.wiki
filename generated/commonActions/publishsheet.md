@@ -10,6 +10,9 @@ Publish sheets in the current app.
 * `thinktime`: Duration to 'think' inbetween publishing sheets (for example, `1h`, `30s` or `1m10s`). Defaults to 100ms.
 
 ### Example
+
+Publish two sheets
+
 ```json
 {
      "label": "PublishSheets",
@@ -17,6 +20,19 @@ Publish sheets in the current app.
      "settings": {
        "mode": "sheetids",
        "sheetIds": ["qmGcYS", "bKbmgT"]
+     }
+}
+```
+
+Publish all unpublished sheets with 5 seconds think time in between each one
+
+```json
+{
+     "label": "PublishSheets",
+     "action": "publishsheet",
+     "settings": {
+       "mode": "allsheets",
+       "thinktime": "5s"
      }
 }
 ```

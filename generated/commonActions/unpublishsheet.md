@@ -6,7 +6,7 @@ Unpublish sheets in the current app.
     * `allsheets`: Unpublish all sheets in the app.
     * `sheetids`: Only unpublish the sheets specified by the `sheetIds` array.
 * `sheetIds`: (optional) Array of sheet IDs for the `sheetids` mode.
-* `thinktime`: Duration to 'think' inbetween publishing sheets (for example, `1h`, `30s` or `1m10s`). Defaults to 100ms.
+* `thinktime`: Duration to 'think' inbetween unpublishing sheets (for example, `1h`, `30s` or `1m10s`). Defaults to 100ms.
 
 ### Example
 ```json
