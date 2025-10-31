@@ -23,8 +23,13 @@ Open an app.
 * `filename`: Path to a file in which each line represents an app. Used with `appmode` set to `randomnamefromfile`, `randomguidfromfile`, `roundnamefromfile` or `roundguidfromfile`.
 * `externalhost`: (optional) Sets an external host to be used instead of `server` configured in connection settings.
 * `unique`: Create unqiue engine session not re-using session from previous connection with same user. Defaults to false.
+* `timeouts`: (optional) Custom timeouts for connect and open part of `openapp`.
+  * `connect`: (optional) Custom timeout for connecting to engine (for example, `10m`, `30s` or `1m10s`)
+  * `open`: (optional) Custom timeout for openapp request (for example, `10m`, `30s` or `1m10s`)
 
 ### Examples
+
+Open app using specific `guid`
 
 ```json
 {
@@ -37,13 +42,50 @@ Open an app.
 }
 ```
 
+Open app using random `guid` from a list
+
 ```json
 {
      "label": "OpenApp",
      "action": "OpenApp",
      "settings": {
          "appmode": "randomguidfromlist",
-         "list": ["7967af99-68b6-464a-86de-81de8937dd56", "ca1a9720-0f42-48e5-baa5-597dd11b6cad"]
+         "list": [
+            "7967af99-68b6-464a-86de-81de8937dd56", "ca1a9720-0f42-48e5-baa5-597dd11b6cad"
+         ]
+     }
+}
+```
+
+Open apps round robin from list using app name (requires preceeding action which has filled the artifact map with app names)
+
+```json
+{
+     "label": "OpenApp",
+     "action": "OpenApp",
+     "settings": {
+         "appmode": "roundnamefromlist",
+         "list": [
+            "MyApp1",
+            "MyApp2"
+         ]
+     }
+}
+```
+
+Open app with custom timeouts for connecting to engine and opening app in engine. This can be used for particularly slow apps to open.
+
+```json
+{
+     "label": "OpenApp",
+     "action": "OpenApp",
+     "settings": {
+         "appmode": "guid",
+         "app": "7967af99-68b6-464a-86de-81de8937dd56",
+         "timeouts" : {
+            "connect": "6m",
+            "open" : "7m30s"
+         }
      }
 }
 ```
