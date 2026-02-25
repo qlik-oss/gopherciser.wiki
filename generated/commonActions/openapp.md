@@ -26,6 +26,7 @@ Open an app.
 * `timeouts`: (optional) Custom timeouts for connect and open part of `openapp`.
   * `connect`: (optional) Custom timeout for connecting to engine (for example, `10m`, `30s` or `1m10s`)
   * `open`: (optional) Custom timeout for openapp request (for example, `10m`, `30s` or `1m10s`)
+* `nodata`: (optional) Open app without data
 
 ### Examples
 
@@ -90,3 +91,16 @@ Open app with custom timeouts for connecting to engine and opening app in engine
 }
 ```
 
+Open app with no data
+
+```json
+{
+     "label": "OpenApp",
+     "action": "OpenApp",
+     "settings": {
+         "appmode": "guid",
+         "app": "7967af99-68b6-464a-86de-81de8937dd56",
+         "nodata": true
+     }
+}
+```
