@@ -12,7 +12,7 @@ Perform a query in the Qlik Sense hub insight advisor.
 * `file`: Path to query file.
 * `app`: Optional name of app to pick in followup queries. If not set, a random app is picked.
 * `saveimages`: Save images of charts to file.
-* `saveimagefile`: File name of saved images. Defaults to server side file name. Supports [Session Variables](https://github.com/qlik-trial/gopherciser-oss/blob/master/docs/settingup.md#session-variables).
+* `saveimagefile`: File name of saved images. Defaults to server side file name. Supports [Session Variables](https://github.com/qlik-oss/gopherciser/blob/master/docs/settingup.md#session-variables).
 * `thinktime`: Settings for the `thinktime` action, which is automatically inserted before each followup. Defaults to a uniform distribution with mean=8 and deviation=4.
   * `type`: Type of think time
       * `static`: Static think time, defined by `delay`.
@@ -160,7 +160,7 @@ See detailed examples of settings in the documentation for thinktime action.
 #### Save chart images to file with custom name
 
 The `saveimagefile` file name template setting supports
-[Session Variables](https://github.com/qlik-trial/gopherciser-oss/blob/master/docs/settingup.md#session-variables).
+[Session Variables](https://github.com/qlik-oss/gopherciser/blob/master/docs/settingup.md#session-variables).
 You can apart from session variables include the following action local variables in the `saveimagefile` file name template:
 - .Local.ImageCount - _the number of images written to file_
 - .Local.ServerFileName - _the server side name of image file_
