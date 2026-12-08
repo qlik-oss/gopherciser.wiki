@@ -40,6 +40,7 @@ The generated rsa.cer is what's used when creating the virtual proxy with `JWT` 
 * `appext`: Replace `app` in the connect URL for the `openapp` action. Defaults to `app`, if omitted.
 * `headers`: Headers to use in requests.
 * `maxframesize`: (Default 0 - No limit). Max size in bytes allowed to be read on sense websocket.
+* `identity`: (optional) Engine session identity, added to the connect URL as `/identity/<identity>` so that the same user can open the same app in separate engine sessions (e.g. selections are not shared). Supports the same template syntax as `claims` (e.g. `{{uuid}}`) and is evaluated once per opened app, so a reconnect re-attaches to the same session.
 
 ### Examples
 
